@@ -4,7 +4,7 @@
 
 L'assistant personnel de Thousand Labs pour Android. Il agit sur le téléphone à la voix ou au clavier. Deux modes au choix, en haut de l'écran : En ligne, pour discuter et poser des questions, et Hors ligne, où rien ne sort du téléphone.
 
-**[Télécharger la dernière version](https://github.com/ThousandLabs-Games/Atlas-Telechargement/raw/main/Atlas.apk)** · version 1.3, 93 Mo · Android 10 ou plus récent
+**[Télécharger la dernière version](https://github.com/ThousandLabs-Games/Atlas-Telechargement/raw/main/Atlas.apk)** · version 1.4, 93 Mo · Android 10 ou plus récent
 
 ## Ce qu'il fait
 - Alarmes, minuteurs, rappels, agenda, lampe, son, luminosité, mode silencieux, ouverture d'applis
@@ -13,7 +13,9 @@ L'assistant personnel de Thousand Labs pour Android. Il agit sur le téléphone 
 - Appels et messages préparés, toujours avec accord
 - Retour en arrière : « remets comme avant »
 - Apprentissage : « quand je dis on décolle, ça veut dire mode cours », et un espace Intelligence à remplir soi-même
-- Commande de [Sunny Deck](https://github.com/ThousandLabs-Games/Sunny-Deck) : clim, télé, tableau, classe (version 3.10 ou plus récente)
+- Commande de [Sunny Deck](https://github.com/ThousandLabs-Games/Sunny-Deck) : clim, télé, tableau, classe (version 3.11 ou plus récente pour le dessin)
+- Mode Tableau : « page 3 », « agrandis », « écris Chapitre 2 », « dessine un ballon de basket »
+- Documents d'[All Blue](https://github.com/ThousandLabs/All-Blue) : les trouver, les projeter, les faire lire (dernière version d'All Blue)
 - Discussion suivie et réponses aux questions, en ligne
 - Dictée : le texte s'écrit en direct, puis on l'envoie ou on le corrige
 - Aide sur les applis Thousand Labs, tirée de leurs guides, même sans réseau
@@ -23,10 +25,10 @@ Il ne lit ni les messages, ni les notifications, ni l'écran. Il n'écrit aucun 
 
 ## Ce qui part en ligne
 Seulement en mode En ligne, vers un gardien chez Cloudflare qui n'obéit qu'à un téléphone et ne garde rien :
-- le texte de la demande et les six derniers échanges, noms et numéros masqués ;
+- le texte de la demande et les six derniers échanges, noms et numéros masqués, et le genre de chose en cours (« un document est au tableau », sans son nom) ;
 - le son d'une dictée, après un appui sur le micro. Dans une voix, les noms ne peuvent pas être masqués. Cet envoi a son interrupteur.
 
-Jamais : messages, fichiers, contacts, souvenirs, espace Intelligence, mots de passe. Chaque envoi est dans le journal.
+Jamais : messages, fichiers, noms de documents trouvés sur le téléphone, contacts, souvenirs, espace Intelligence, mots de passe. Chaque envoi est dans le journal.
 
 ## Installation
 1. Télécharger `Atlas.apk`, l'ouvrir et accepter l'installation.
@@ -37,6 +39,22 @@ Jamais : messages, fichiers, contacts, souvenirs, espace Intelligence, mots de p
 Modèle de sens tiré de paraphrase-multilingual-MiniLM-L12-v2 (sentence-transformers, Apache 2.0). MASSIVE (Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Vosk, modèle français (Alpha Cephei, Apache 2.0). En ligne : Whisper large v3 turbo (OpenAI, MIT) et Gemma 4 (Google), chez Cloudflare. Icônes Lucide (ISC). Police Figtree (OFL).
 
 ## Nouveautés
+### 1.4
+
+- Mode Tableau : « prends le contrôle du tableau », et les ordres vont au tableau jusqu'à « rends le tableau »
+- Il dessine au tableau : 221 objets et des schémas, tracés peu à peu, puis « ajoute une étape », « mets-le en vert »
+- Il trouve les documents dans All Blue, les projette ou les fait lire à voix haute
+- Il suit la conversation : « ce document », « le deuxième », « non, l'autre », « reviens au document »
+- Plusieurs étapes d'un coup : « trouve le cours de macro, mets-le au tableau page 12 et agrandis »
+- « Comment je connecte mon téléphone au tableau ? » : il guide, une étape à la fois
+- La fenêtre tirée vers le haut devient la vraie appli, présente dans les applis récentes
+- Plus rapide en ligne, et un ordre simple dicté se fait sans Internet
+- Discussion plus agréable : il dit ce qu'il fait, un bouton l'arrête, l'écran ne saute plus, le texte en cours n'est plus perdu
+
+Ses limites : il ne voit pas le tableau, et ne dessine que sur la page de Sunny Deck. Hors ligne, il comprend moins bien les longues phrases.
+
+Se pose par-dessus la 1.3 : réglages, voix apprise et enregistrement sont gardés. Mettre d'abord à jour Sunny Deck (3.11) et All Blue.
+
 ### 1.3
 
 - Mode En ligne ou Hors ligne, au choix en haut de l'écran. Hors ligne automatique sans réseau, en panne ou quand le quota du jour est vide
@@ -72,4 +90,4 @@ Se pose par-dessus la 1.1 : réglages, voix apprise et enregistrement sont gard�
 - « Dis Atlas » en charge ou pendant un temps choisi, pour une seule voix
 - Tout sur le téléphone, avec un journal et un interrupteur par capacité
 
-Empreinte SHA-256 du fichier : `1a9d4f36207dd124e629a178761871be5fd147056033a5e9d5422cc71aa2da9f`
+Empreinte SHA-256 du fichier : `86ecf65993b3c9a8ed87cae1490c6cb21b09ed88c8955c75295db7d9a3fe1ed5`
