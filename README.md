@@ -4,7 +4,7 @@
 
 L'assistant personnel de Thousand Labs pour Android. Il agit sur le téléphone à la voix ou au clavier. Deux modes au choix, en haut de l'écran : En ligne, pour discuter et poser des questions, et Hors ligne, où rien ne sort du téléphone.
 
-**[Télécharger la dernière version](https://github.com/ThousandLabs-Games/Atlas-Telechargement/raw/main/Atlas.apk)** · version 1.4, 93 Mo · Android 10 ou plus récent
+**[Télécharger la dernière version](https://github.com/ThousandLabs-Games/Atlas-Telechargement/raw/main/Atlas.apk)** · version 1.5, 94 Mo · Android 10 ou plus récent
 
 ## Ce qu'il fait
 - Alarmes, minuteurs, rappels, agenda, lampe, son, luminosité, mode silencieux, ouverture d'applis
@@ -14,7 +14,8 @@ L'assistant personnel de Thousand Labs pour Android. Il agit sur le téléphone 
 - Retour en arrière : « remets comme avant »
 - Apprentissage : « quand je dis on décolle, ça veut dire mode cours », et un espace Intelligence à remplir soi-même
 - Commande de [Sunny Deck](https://github.com/ThousandLabs-Games/Sunny-Deck) : clim, télé, tableau, classe (version 3.11 ou plus récente pour le dessin)
-- Mode Tableau : « page 3 », « agrandis », « écris Chapitre 2 », « dessine un ballon de basket »
+- Mode Tableau : « page 3 », « agrandis », « écris Chapitre 2 », « dessine un chapeau de paille »
+- Dessin au tableau : plus de neuf cents objets en couleurs sans Internet ; en ligne, il dessine aussi le reste (« refais-le mieux », « ajoute un ruban rouge »)
 - Documents d'[All Blue](https://github.com/ThousandLabs/All-Blue) : les trouver, les projeter, les faire lire (dernière version d'All Blue)
 - Discussion suivie et réponses aux questions, en ligne
 - Dictée : le texte s'écrit en direct, puis on l'envoie ou on le corrige
@@ -27,6 +28,7 @@ Il ne lit ni les messages, ni les notifications, ni l'écran. Il n'écrit aucun 
 Seulement en mode En ligne, vers un gardien chez Cloudflare qui n'obéit qu'à un téléphone et ne garde rien :
 - le texte de la demande et les six derniers échanges, noms et numéros masqués, et le genre de chose en cours (« un document est au tableau », sans son nom) ;
 - le son d'une dictée, après un appui sur le micro. Dans une voix, les noms ne peuvent pas être masqués. Cet envoi a son interrupteur.
+- pour un dessin libre : le nom de l'objet, la retouche demandée et, pour une retouche, le dessin à retoucher.
 
 Jamais : messages, fichiers, noms de documents trouvés sur le téléphone, contacts, souvenirs, espace Intelligence, mots de passe. Chaque envoi est dans le journal.
 
@@ -36,9 +38,20 @@ Jamais : messages, fichiers, noms de documents trouvés sur le téléphone, cont
 3. Le guide « Comment faire » est dans Réglages.
 
 ## Crédits
-Modèle de sens tiré de paraphrase-multilingual-MiniLM-L12-v2 (sentence-transformers, Apache 2.0). MASSIVE (Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Vosk, modèle français (Alpha Cephei, Apache 2.0). En ligne : Whisper large v3 turbo (OpenAI, MIT) et Gemma 4 (Google), chez Cloudflare. Icônes Lucide (ISC). Police Figtree (OFL).
+Dessins : [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (Microsoft, MIT), [Lucide](https://lucide.dev) (ISC). Dessin libre : Qwen3.8 chez Cloudflare. Modèle de sens tiré de paraphrase-multilingual-MiniLM-L12-v2 (sentence-transformers, Apache 2.0). MASSIVE (Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Vosk, modèle français (Alpha Cephei, Apache 2.0). En ligne : Whisper large v3 turbo (OpenAI, MIT) et Gemma 4 (Google), chez Cloudflare. Icônes Lucide (ISC). Police Figtree (OFL).
 
 ## Nouveautés
+### 1.5
+
+- Plus de neuf cents dessins en couleurs, même sans Internet : chapeau de paille, baobab, château, drapeau du Sénégal
+- En ligne, il dessine aussi ce qu'il n'a pas, puis le retouche : « refais-le mieux », « ajoute un ruban rouge », « plus grand », « en bleu »
+- « Fais un dessin au hasard » en tire un au sort
+- Il ne fait plus un schéma quand on lui demande un dessin
+
+Un dessin libre reste simple, prend une dizaine de secondes et compte environ comme sept questions. « Improvise » reprend le dernier objet demandé.
+
+Se pose par-dessus la 1.4 : réglages, voix apprise et enregistrement sont gardés.
+
 ### 1.4
 
 - Mode Tableau : « prends le contrôle du tableau », et les ordres vont au tableau jusqu'à « rends le tableau »
@@ -90,4 +103,4 @@ Se pose par-dessus la 1.1 : réglages, voix apprise et enregistrement sont gard�
 - « Dis Atlas » en charge ou pendant un temps choisi, pour une seule voix
 - Tout sur le téléphone, avec un journal et un interrupteur par capacité
 
-Empreinte SHA-256 du fichier : `86ecf65993b3c9a8ed87cae1490c6cb21b09ed88c8955c75295db7d9a3fe1ed5`
+Empreinte SHA-256 du fichier : `30d73f697da562f986e3401b6aa9f45b881d04c5636ecfb16833f2f638f82fe8`
