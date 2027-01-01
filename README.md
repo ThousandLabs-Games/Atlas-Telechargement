@@ -4,7 +4,7 @@
 
 L'assistant personnel de Thousand Labs pour Android. Il agit sur le téléphone à la voix ou au clavier, et fonctionne sans Internet.
 
-**[Télécharger la dernière version](https://github.com/ThousandLabs-Games/Atlas-Telechargement/releases/latest/download/Atlas.apk)** · Android 10 ou plus récent
+**[Télécharger la dernière version](https://github.com/ThousandLabs-Games/Atlas-Telechargement/raw/main/Atlas.apk)** · version 1.1, 61 Mo · Android 10 ou plus récent
 
 ## Ce qu'il fait
 - Alarmes, minuteurs, rappels, agenda, lampe, son, luminosité, mode silencieux, ouverture d'applis
@@ -23,3 +23,14 @@ Il ne lit ni les messages, ni les notifications, ni l'écran. Il n'enregistre au
 
 ## Crédits
 MASSIVE (Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Vosk, modèle français (Alpha Cephei, Apache 2.0). Icônes Lucide (ISC). Police Figtree (OFL).
+
+## Nouveautés
+### 1.1
+
+- Assistant par défaut : s'ouvre d'un geste par-dessus les autres applis et écoute tout de suite
+- Alarmes, minuteurs, rappels, notes, listes, lampe, son, luminosité, applis, calculs, conversions
+- Modes à composer soi-même, ordres programmés, règles automatiques, retour en arrière
+- « Dis Atlas » en charge ou pendant un temps choisi, pour une seule voix
+- Tout sur le téléphone, avec un journal et un interrupteur par capacité
+
+Empreinte SHA-256 du fichier : `4fbe150b5cccda085d20ab1ecdc9f955959b91171afdcfda019dd5ee26d467c9`
